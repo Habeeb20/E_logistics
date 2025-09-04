@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-yellow: #FFC107;
+  --app-dark-gray: #333333;
+  --app-light-gray: #E0E0E0;
+  --app-white: #fff;
+}
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Loading.jsx animations */
+@keyframes path {
+  0% {
+    stroke-dashoffset: 100;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-path {
+  stroke-dasharray: 100;
+  animation: path 3s linear infinite;
+}
+
+@keyframes along-path {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(20px) translateY(-10px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-along-path {
+  animation: along-path 4s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+}
+
+.animate-sparkle {
+  animation: sparkle 1.5s infinite;
+}
+
+.animate-sparkle-delay {
+  animation: sparkle 1.5s infinite 0.5s;
+}
+
+@keyframes type {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+.animate-type {
+  animation: type 2s infinite;
+}
+
+@keyframes wave {
+  0% {
+    width: 0;
+    background: linear-gradient(90deg, var(--app-yellow), #FFD54F);
+  }
+  50% {
+    width: 100%;
+    background: linear-gradient(90deg, #FFD54F, var(--app-yellow));
+  }
+  100% {
+    width: 0;
+    background: linear-gradient(90deg, var(--app-yellow), #FFD54F);
+  }
+}
+
+.animate-wave {
+  animation: wave 2.5s infinite;
+}
+
+@keyframes glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(255, 193, 7, 0.3));
+  }
+  50% {
+    filter: drop-shadow(0 0 12px rgba(255, 193, 7, 0.6));
+  }
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite;
+}
+
+@keyframes orbit {
+  0% {
+    transform: translate(60px, 60px) rotate(0deg) translate(30px) rotate(0deg);
+  }
+  100% {
+    transform: translate(60px, 60px) rotate(360deg) translate(30px) rotate(-360deg);
+  }
+}
+
+.animate-orbit {
+  animation: orbit 3s linear infinite;
+}
+
+/* InteractiveBanner.jsx and Landing.jsx animations */
+@keyframes slide-in {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 1s ease-out;
+}
+
+.animate-slide-in-delay {
+  animation: slide-in 1s ease-out 0.3s forwards;
+  opacity: 0;
+}
+
+@keyframes bounce-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s ease-in-out infinite;
+}
+
+@keyframes drive {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(100px);
+  }
+}
+
+.animate-drive {
+  animation: drive 5s linear infinite;
+}
+
+@keyframes drive-fast {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(150px);
+  }
+}
+
+.animate-drive-fast {
+  animation: drive-fast 3s linear infinite;
+}
